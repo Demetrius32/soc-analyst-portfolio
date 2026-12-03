@@ -24,7 +24,7 @@ An Ubuntu server exposes FTP, Telnet, SMB and root SSH, and has a hidden second 
    ```
    ssh -l root 192.168.1.25
    telnet 192.168.1.25
-   smbclient -L \\\\192.168.1.25
+   smbclient -L //192.168.1.25
    ```
 4. **Harden: check sudo, find and remove extra UID-0 accounts, reset passwords**
    ```
