@@ -13,7 +13,7 @@ A Windows server has anonymous FTP, a default web server, an enabled Guest accou
 1. **Recon the target**
    ```
    nmap 192.168.1.100
-   smbclient -L \\\\192.168.1.100
+   smbclient -L //192.168.1.100
    ```
 2. **Show anonymous FTP allows file uploads**
    ```
